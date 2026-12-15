@@ -6,12 +6,16 @@
 </head><body>
 <header><div class="wrap"><a class="brand" href="index.html"><img src="icon.png" alt="" width="40" height="40">OSKTGUI</a>
 <nav aria-label="Documentation"><a href="index.html" aria-current="page">Product</a><a href="privacy.html">Privacy</a><a href="license.html">License</a><a href="security.html">Security</a><a href="support.html">Support</a></nav></div></header>
-<main><div class="hero"><div class="wrap"><div><p class="tag">VS Code desktop / 0.4.4</p>
+<main><div class="hero"><div class="wrap"><div><p class="tag">VS Code desktop / 0.5.0</p>
 <h1>Legacy to React Toolkit</h1><p class="lead">Analyze Razor and HTML views with AngularJS 1.5.x controllers. Turn supported JavaScript and static jQuery interactions into reviewable React 18 drafts written in TypeScript (TSX).</p><a class="button" href="#install">Installation guide →</a></div>
 <img src="icon.png" alt=""></div></div>
 <section class="wrap" id="install"><p class="tag">Getting started</p><h2>Install in desktop VS Code</h2>
 <p>Find osktgui.legacy-to-react-toolkit in Extensions and check the publisher before installing or updating. For a verified local package, use Install from VSIX.</p>
 <div class="note"><h3>Compatibility</h3><p>Verified with VS Code 1.150.0 on macOS Apple Silicon. Windows, Linux and the declared minimum of VS Code 1.85.0 remain unverified. Use a trusted local folder in VS Code 1.x with a Node worker host. Restricted Mode, virtual workspaces and web editors are unsupported.</p></div></section>
+<section class="wrap"><p class="tag">Adaptive Migration Engine</p><h2>Move one verified part at a time</h2>
+<h3>Preserve-first</h3><p>Review closed JavaScript helpers alongside blocked declarations. LRT checks bindings, writes and captured values. Uncertain aliases, receivers and external effects can prevent extraction.</p>
+<h3>Restricted composition</h3><p>For a single fixed text input, LRT can combine live reads, state updates and an injected service in a separate LrtSubmission export. Mount it with your service. Check errors, retries and concurrent responses. Stopping view updates leaves transport cancellation to the service.</p>
+<h3>Project Knowledge v1</h3><p>Configure Mapping can remember a confirmed JSON mapping when version is 1 and remember is true. Reuse requires a compatible screen, the same workspace and target root, and a current contract. Review changed files before confirming again. Clear Mapping removes the active root’s decision. Reset Migration Session retains saved decisions. Read about <a href="privacy.html">local storage and consent</a>.</p></section>
 <section class="wrap"><p class="tag">Workflow</p><h2>From a click to a tested draft</h2>
 <ol class="steps">
 <li><h3>Analyze the current view</h3>Right-click a CSHTML or HTML view and choose LRT: Analyze Current View. LRT follows static local scripts, including Razor sections and simple literal bundles. Choose the application root if prompted. Use Discover Linked Sources to adjust scripts and Refresh Migration Session after edits. Start or Change Migration Session also supports manual pairing.</li>
@@ -30,7 +34,7 @@
 <li><strong>Generate Diagnostic Report</strong> opens a read-only aggregate preview. Use Export Preview Safely to create a new workspace JSON file after review.</li></ol>
 <p>Automatic anonymization cannot guarantee confidentiality. Local export does not authorize external transfer. Follow corporate policies and obtain permission before sharing any report.</p></section>
 <section class="wrap"><h2>Plan for large screens</h2>
-<p>On a synthetic 50,000-line controller, median time rose 10.5% and peak process RSS rose 20.5% versus 0.4.3 on macOS arm64. Each input document can be up to 8 MiB. Automatic discovery accepts up to 17 linked scripts totaling 16 MiB. Exploratory React discovery can return partial results at 1,024 sources or 16 MiB. Mapping needs a complete scan within 1,000 files and 16 MiB. The worker’s 384 MiB old-generation heap limit does not cap total memory. Choose a narrow target folder and review the <a href="security.html">resource limits</a> before scanning.</p>
+<p>On a synthetic 50,000-line controller, median worker time was 7.808 s and median peak process RSS was 554 MiB across three runs on macOS arm64. Each input document can be up to 8 MiB. Automatic discovery accepts up to 17 linked scripts totaling 16 MiB. Exploratory React discovery can return partial results at 1,024 sources or 16 MiB. Mapping needs a complete scan within 1,000 files and 16 MiB. The worker’s 384 MiB old-generation heap limit does not cap total memory. Choose a narrow target folder and review the <a href="security.html">resource limits</a> before scanning.</p>
 <h2>Works offline</h2><p>LRT never runs selected code. It uses no AI runtime, extension telemetry or external network requests. VS Code may communicate independently. <a href="privacy.html">Read the privacy statement</a>.</p></section></main>
 <footer><div class="wrap"><strong>OSKTGUI · Legacy to React Toolkit</strong><a href="support.html">Contact support →</a></div></footer>
 </body></html>
