@@ -43,3 +43,6 @@ footer{border-top:1px solid var(--line);font-size:14px}
 footer .wrap{padding:26px 0}
 pre{white-space:pre-wrap;font:inherit;overflow-wrap:anywhere}
 @media(max-width:700px){.hero .wrap,.steps{grid-template-columns:1fr}.hero img{display:none}nav{gap:10px 15px;font-size:14px}header .wrap{gap:14px}.note{padding:20px}section.wrap,article{padding-block:36px}}
+
+#preview {scroll-margin-top:2rem}
+article,section.wrap{overflow-wrap:anywhere}
